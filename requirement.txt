@@ -1,0 +1,16 @@
+requests
+paramiko
+aiohttp
+beautifulsoup4
+openai
+urllib3
+python-dotenv
+colorama
+selenium
+cryptography
+lxml
+html5lib
+certifi
+chardet
+groq
+

@@ -1,0 +1,11 @@
+.env
+key.txt
+venv/
+__pycache__/
+*.pyc
+*.pyo
+logs/
+reports/
+*.log
+passfile.txt
+userlist.txt
